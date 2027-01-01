@@ -81,6 +81,6 @@
     "tags": "v1.30.0,v1.30,latest",
     "micropython": "v1.30.0",
     "publish": true,
-    "built": true
+    "built": false
   }
 ]
