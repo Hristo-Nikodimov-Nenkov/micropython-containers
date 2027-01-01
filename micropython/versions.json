@@ -72,8 +72,14 @@
     "built": true
   },
   {
-    "tags": "v1.29.0,v1.29,latest",
+    "tags": "v1.29.0,v1.29",
     "micropython": "v1.29.0",
+    "publish": true,
+    "built": true
+  },
+  {
+    "tags": "v1.30.0,v1.30,latest",
+    "micropython": "v1.30.0",
     "publish": true,
     "built": true
   }
