@@ -60,6 +60,6 @@
     "esp_idf": "v5.5.6",
     "tags": "v1.30.0_v5.5.6,v1.30_v5.5.6,v1.30.0_v5.5,v1.30_v5.5,latest",
     "publish": true,
-    "built": false
+    "built": true
   }
 ]
